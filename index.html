@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Landing</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playwrite+Australia+QLD&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      .font-playwrite {
+        font-family: "Playwrite Australia QLD", serif;
+      }
+      html,
+      body {
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        padding-bottom: 0 !important;
+      }
+/* Target the scrollbar track */
+::-webkit-scrollbar {
+  width: 12px; /* width of vertical scrollbar */
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: rgb(245, 241, 238);
+  border-radius: 10px;
+}
+
+/* Scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+  background-color: rgb(65, 22, 2);
+  border-radius: 10px;
+  border: 3px solid rgb(65, 22, 2) ; /* space around thumb */
+}
+
+
+
+    
+    </style>
+  </head>
+  <body>
+    <header
+      class="static flex justify-between items-center p-4 shadow-md bg-amber-50"
+    >
+      <!-- Logo -->
+      <div class="flex items-center gap-2">
+        <img src="imgs/logo.png" alt="LOGO" class="w-16 h-16" />
+        <span  
+           class="w-30 font-playwrite text-3xl text-yellow-900"
+          >Bonjour</span
+        >
+      </div>
+
+      <!-- Nav for Desktop -->
+      <nav
+        class="hidden md:flex items-center text-lg gap-10 font-bold text-yellow-950 font-playwrite"
+      >
+        <a href="#" class="hover:text-amber-700">Menu</a>
+        <a href="#" class="hover:text-amber-700">About Us</a>
+        <a href="#" class="hover:text-amber-700">Contact</a>
+        <button
+          class="border border-yellow-950 px-4 py-2 rounded hover:bg-yellow-950 hover:text-white cursor-pointer transition"
+        >
+          Get Started
+        </button>
+      </nav>
+
+      <!--nav for mobile -->
+
+      <nav
+        class="md:hidden flex justify-end items-center gap-8 font-bold text-yellow-950 font-playwrite"
+      >
+        <div
+          id="features-list"
+          class="relative md:hidden text-yellow-950 hover:text-amber-800 font-bold text-lg transition-all"
+        >
+          <i
+            class="fa-solid fa-bars text-3xl text-yellow-800 cursor-pointer"
+          ></i>
+        </div>
+      </nav>
+    </header>
+
+    <!-- menu for mobile -->
+    <ul
+  id="toggle-list"
+  class="z-20 hidden translate-x-[150%]  transition-transform duration-1000 rounded-md font-playwrite bg-yellow-700 w-40 text-center text-white absolute top-25 right-2"
+>
+      <li
+        class="hover:bg-yellow-600 hover:rounded-t-md border-b-1 border-white p-2 border-w transition-all font-bold"
+      >
+        <a href="#">Menu</a>
+      </li>
+      <li
+        class="hover:bg-yellow-600 border-b-1 border-white p-2 transition-all font-bold"
+      >
+        <a href="#">About Us</a>
+      </li>
+      <li
+        class="hover:bg-yellow-600 border-b-1 border-white p-2 transition-all font-bold"
+      >
+        <a href="#">Contact</a>
+      </li>
+      <li
+        class="hover:bg-yellow-600 hover:rounded-b-md pb-2 pt-1 transition-all font-bold"
+      >
+        <a href="#">Order now</a>
+      </li>
+    </ul>
+    <!--end of toggle-->
+    <!--end of header-->
+    <!--start of hero section-->
+    <div class="statichero-section w-full h-fit relative">
+      <div
+        class="caption absolute z-10 w-1/2 text-white md:top-10 md:left-10 -top-4"
+      >
+        <h1  data-aos="fade-up"
+          data-aos-duration="600"
+          data-aos-once="true" class="md:text-4xl text-lg mt-12 ml-5 mb-2 font-bold">
+          Where Every Cup Tells a Story
+        </h1>
+        <p  data-aos="fade-up"
+          data-aos-duration="700"
+          data-aos-once="true" class="md:text-lg text-xs ml-5 mb-2 mt-1 md:leading-8">
+          Enjoy Freshly Brewed Moments
+        </p>
+        <button  data-aos="fade-up"
+          data-aos-duration="800"
+          data-aos-once="true"
+          class="p-1 rounded-md text-xs md:text-base cursor-pointer hover:bg-orange-600 shadow-slate-50 shadow-sm bg-orange-900 font-bold absolute ml-5"
+        >
+          Order now
+        </button>
+      </div>
+
+      <img
+        src="imgs/img1.jpg"
+        alt="HeroImg"
+        class="w-[100%] h-[270px] md:h-[500px]"
+      />
+      <img
+       
+        src="imgs/cir_img.jpg"
+        alt="circle"
+        class="w-[100px] h-[100px] md:w-[200px] md:h-[200px] rounded-full absolute transform translate-x-[10%] translate-y-[-50%] shadow-2xl  hover:shadow-emerald-50 transition-shadow duration-300"
+      />
+    </div>
+    <!--start the best taste-->
+    <div class="bg-amber-50 w-full py-10 flex flex-col items-center">
+      <div class="font-playwrite flex justify-center items-center mb-8">
+        <h2
+          data-aos="fade-down"
+          data-aos-duration="800"
+          data-aos-once="true"
+          class="inline-block font-bold text-3xl text-amber-800 border-b-2 border-amber-700 pb-1 border-double"
+        >
+          Top Picks
+        </h2>
+      </div>
+      <!--card-->
+
+      <div
+        class="cards font-playwrite grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4 max-w-6xl mx-auto"
+      >
+        <div
+          data-aos="fade-right"
+          data-aos-duration="600"
+          class="flex flex-col items-center bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+        >
+          <img
+            src="imgs/drink1.jpg"
+            alt=""
+            class="w-[96%] h-[250px] rounded-lg shadow-lg m-2"
+          />
+          <div class="p-4 flex-1">
+            <h3 class="text-lg font-bold text-amber-900 mb-2">
+              Iced Mocha Delight
+            </h3>
+            <p class="text-sm text-gray-600 mb-3 line-clamp-2">
+              Espresso, cold milk, chocolate syrup, whipped cream, chocolate
+              chunks
+            </p>
+            <p class="text-xl font-bold text-amber-800">70 LE</p>
+          </div>
+          <button
+            class="border-2 m-1 rounded-md w-full bg-orange-900 hover:bg-orange-800 text-white py-2 cursor-pointer"
+          >
+            Order now
+          </button>
+        </div>
+
+        <div
+          data-aos="fade-left"
+          data-aos-duration="600"
+          class="flex flex-col bg-white items-center rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+        >
+          <img
+            src="imgs/bread1.jpg"
+            alt=""
+            class="w-[96%] h-[250px] rounded-lg shadow-lg m-2"
+          />
+          <div class="p-4 flex-1">
+            <h3 class="text-lg font-bold text-amber-900 mb-2">
+              Classic Croissant Rolls
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">
+              Fresh butter, flaky pastry, a hint of vanilla sugar
+            </p>
+            <p class="text-xl font-bold text-amber-800">45 LE</p>
+          </div>
+          <button
+            class="border-2 m-1 w-full rounded-md bg-orange-900 hover:bg-orange-800 text-white py-2 cursor-pointer"
+          >
+            Order now
+          </button>
+        </div>
+
+        <div
+          data-aos="fade-right"
+          data-aos-duration="600"
+          class="flex flex-col bg-white items-center rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+        >
+          <img
+            src="imgs/drink2.jpg"
+            alt=""
+            class="w-[96%] h-[250px] rounded-lg shadow-lg m-2"
+          />
+          <div class="p-4 flex-1">
+            <h3 class="text-lg font-bold text-amber-900 mb-2">
+              Hot Cappuccino
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">
+              Espresso, steamed milk, milk foam, cocoa powder
+            </p>
+            <p class="text-xl font-bold text-amber-800">60 LE</p>
+          </div>
+          <button
+            class="border-2 m-1 w-full rounded-md bg-orange-900 hover:bg-orange-800 text-white py-2 cursor-pointer"
+          >
+            Order now
+          </button>
+        </div>
+        <div
+          data-aos="fade-left"
+          data-aos-duration="600"
+          class="flex flex-col bg-white items-center rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+        >
+          <img
+            src="imgs/bread2.jpg"
+            alt=""
+            class="w-[96%] h-[250px] rounded-lg shadow-lg m-2"
+          />
+          <div class="p-4 flex-1">
+            <h3 class="text-lg font-bold text-amber-900 mb-2">
+              Honey Butter Bread
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">
+              Freshly baked bread, honey glaze, melted butter, herbs
+            </p>
+            <p class="text-xl font-bold text-amber-800">55 LE</p>
+          </div>
+          <button
+            class="border-2 m-1 w-full rounded-md bg-orange-900 hover:bg-orange-800 text-white py-2 cursor-pointer"
+          >
+            Order now
+          </button>
+        </div>
+      </div>
+
+      <!--offers-->
+      <div
+        class=" font-playwrite offers bg-amber-50 w-full py-10 flex flex-col items-center h-fit"
+      >
+        <div class="font-playwrite flex justify-center items-center mb-8">
+          <h2
+            data-aos="fade-down"
+            data-aos-duration="800"
+            data-aos-once="true"
+            class="inline-block font-bold text-3xl text-amber-800 border-b-2 border-amber-700 pb-1 border-double"
+          >
+            Offers
+          </h2>
+        </div>
+        <div
+          class="offerCards font-playwrite grid grid-cols-1 md:grid-cols-2 gap-8 px-4 max-w-6xl mx-auto"
+        >
+          <div
+            data-aos="fade-up"
+            data-aos-duration="800"
+            class="one relative md:h-[300px] rounded-md hover:-translate-y-1 shadow-slate-400 shadow-md transition-all transition-duration-800"
+          >
+            <img
+              src="imgs/drink3.jpg"
+              alt="offer one"
+              class="h-full w-full rounded-md"
+            />
+            <div
+              class="absolute z-10 text-white top-[25%] left-3 md:left-5 font-bold"
+            >
+              <h3 class="text-lg md:text-3xl">Hot Latte</h3>
+              <p class="">-25% + Croissant Roll</p>
+              <p class="">50 LE</p>
+              <button
+                class="bg-orange-900 hover:bg-orange-700 p-2 rounded-md text-xs mt-4 md:text-sm"
+              >
+                Order now
+              </button>
+            </div>
+          </div>
+          <div
+            data-aos="fade-up"
+            data-aos-duration="800"
+            class="two md:h-[300px] rounded-md hover:-translate-y-1 shadow-slate-400 shadow-md transition-all transition-duration-800"
+          >
+            <img
+              src="imgs/drink4.jpg"
+              alt="offer two"
+              class="h-full w-full rounded-md"
+            />
+            <div
+              class="absolute z-10 text-white top-[25%] left-3 md:left-5 font-bold"
+            >
+              <h3 class="text-lg md:text-3xl">Hot Espresso</h3>
+              <p class="">-25% + Croissant Roll</p>
+              <p class="">50 LE</p>
+              <button
+                class="bg-orange-900 hover:bg-orange-700 p-2 rounded-md text-xs mt-4 md:text-sm"
+              >
+                Order now
+              </button>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+
+      <!--footer-->
+    
+      <footer class="font-playwrite bg-orange-900 text-white p-5 w-full h-[250px] md:h-[140px] relative -bottom-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+
+      <div class="address">
+        <h2 class="">Coffe Shop</h2>
+        <p class="">Cairo compuond 5</p>
+      </div>
+      <div class="contacts ">
+        <h2 class="">Contacts</h2>
+        <div class="flex flex-row gap-4 mt-2">
+          <a href="https://wa.me/01005707613" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp font-bold text-xl"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/amira-alzaian-0323902a1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin font-bold text-xl"></i>
+        </a>
+        </div>
+      </div>
+
+      <div class="info">
+        <p class=""> Made by natural ingredients.</p>
+      </div>
+      <div class="">
+        Developed by: Amira Alzaian.
+      </div>
+      <div class="">
+        &copy; 2025 Bonjour Cafe. All rights reserved.
+      </div>
+
+      </footer>
+ 
+  
+  
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
